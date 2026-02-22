@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Tracking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Progress Tracking</h1>
+        
+        <!-- Navigation Menu -->
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Dashboard</a>
+            <a href="timer.html" class="nav-link">Pomodoro Timer</a>
+            <a href="progress.html" class="nav-link active">Progress Tracking</a>
+        </nav>
+
+        <!-- Progress Overview -->
+        <div class="card">
+            <h2>Your Progress</h2>
+            
+            <div id="noDataMessage">
+                <p>No study plan created yet. Go to the Dashboard to create one!</p>
+            </div>
+
+            <div id="progressContent" class="hidden">
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <div id="progressBar" class="progress-bar">0%</div>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 id="totalHoursDisplay">0</h3>
+                        <p>Total Hours Needed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 id="completedHoursDisplay">0</h3>
+                        <p>Hours Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 id="remainingHoursDisplay">0</h3>
+                        <p>Hours Remaining</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 id="percentageDisplay">0%</h3>
+                        <p>Completion</p>
+                    </div>
+                </div>
+
+                <!-- Subject Info -->
+                <div id="subjectInfo" style="margin-top: 20px; padding: 15px; background: #ecf0f1; border-radius: 5px;">
+                    <h3>📚 Current Subject</h3>
+                    <p id="subjectNameDisplay"></p>
+                    <p id="examDateDisplay"></p>
+                    <p id="daysRemainingDisplay"></p>
+                </div>
+
+                <!-- Reset Button -->
+                <div style="margin-top: 20px; text-align: center;">
+                    <button onclick="resetProgress()" class="btn btn-danger">Reset All Progress</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Study Tips -->
+        <div class="card">
+            <h2>💡 Study Tips</h2>
+            <ul style="line-height: 2; padding-left: 20px;">
+                <li>Consistency is key - study a little every day!</li>
+                <li>Take regular breaks to maintain focus</li>
+                <li>Track your progress to stay motivated</li>
+                <li>Adjust your plan if needed based on your progress</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="progress.js"></script>
+</body>
+</html>

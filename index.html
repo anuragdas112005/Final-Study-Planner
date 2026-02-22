@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Study Planner Dashboard</h1>
+        
+        <!-- Navigation Menu -->
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link active">Dashboard</a>
+            <a href="timer.html" class="nav-link">Pomodoro Timer</a>
+            <a href="progress.html" class="nav-link">Progress Tracking</a>
+        </nav>
+
+        <!-- Input Form Section -->
+        <div class="card">
+            <h2>Create Your Study Plan</h2>
+            
+            <div class="form-group">
+                <label for="subjectName">📖 Subject Name:</label>
+                <input type="text" id="subjectName" placeholder="e.g., Mathematics">
+            </div>
+
+            <div class="form-group">
+                <label for="examDate">📅 Exam Date:</label>
+                <input type="date" id="examDate">
+            </div>
+
+            <div class="form-group">
+                <label for="totalHours">⏰ Total Study Hours:</label>
+                <input type="number" id="totalHours" placeholder="e.g., 40" min="1">
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-group">
+                <button onclick="generatePlan()" class="btn btn-primary">Generate Plan</button>
+                <button onclick="resetForm()" class="btn btn-secondary">Reset</button>
+            </div>
+        </div>
+
+        <!-- Result Display Section -->
+        <div id="resultSection" class="card hidden">
+            <h2>📋 Your Study Plan</h2>
+            <div id="planResult"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
